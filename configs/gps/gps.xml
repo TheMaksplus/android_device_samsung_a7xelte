@@ -16,6 +16,8 @@
        ReAidingOnHotStart="false"
        SuplSslMethod="TLSv1_2"
        SuplEnable="true"
+       SuplServer="supl.google.com"
+       SuplPort="7275"
        SuplUseApn="false"
        SuplTlsCertPath="/system/bin/gps.cer"
        SuplTlsEnable="true"

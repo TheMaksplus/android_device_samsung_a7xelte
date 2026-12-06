@@ -294,4 +294,14 @@
 
     <!-- For performance and storage reasons, limit the number of fingerprints per user -->
     <integer name="config_fingerprintMaxTemplatesPerUser">4</integer>
+
+    <!-- Android 9 Pie GnssLocationProvider reads XTRA/LTO servers from config_gpsParameters
+         (not /system/etc/gps.conf). Omit SUPL_HOST/SUPL_PORT here so libgps does not override
+         gps.xml with SuplTlsEnable=false and SuplVersion=1. -->
+    <string-array translatable="false" name="config_gpsParameters">
+        <item>XTRA_SERVER_1=https://gllto1.glpals.com/4day/v3/latest/lto2.dat</item>
+        <item>XTRA_SERVER_2=https://gllto2.glpals.com/4day/v3/latest/lto2.dat</item>
+        <item>NTP_SERVER=pool.ntp.org</item>
+        <item>SUPL_MODE=1</item>
+    </string-array>
 </resources>
