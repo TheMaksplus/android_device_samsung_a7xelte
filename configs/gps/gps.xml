@@ -11,6 +11,7 @@
        LogDirectory="/storage/emulated/0/gps/broadcom/storage"
 
        LPmode="false"
+       RILEnabled="false"
        CpColdStart="false"
        CpGuardTimeSec="1"
        ReAidingOnHotStart="false"
